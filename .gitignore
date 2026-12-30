@@ -1,0 +1,7 @@
+# No Apple firmware in this repo — supply your own from an IPSW.
+*.im4p
+*.im4m
+*.ipsw
+*.dmg
+*.bin
+deps/
